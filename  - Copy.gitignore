@@ -1,0 +1,20 @@
+# environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data and large working files (download with fetch_data.py; labels from the GitHub release)
+cocr_work/
+cocr_zips/
+cocr_data/
+outputs_cocr/data/labels_s*.npz
+*.zip
+*.npy
+*.pt
+*.pth
+
+# run outputs (small summaries live in results/)
+outputs_v4/
+logs/
