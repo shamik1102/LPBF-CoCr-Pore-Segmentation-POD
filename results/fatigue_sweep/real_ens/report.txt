@@ -1,0 +1,68 @@
+====================================================================================================
+AIM 2 on CoCr: internal pores only (C = 1.56), HV 382, defect-free limit 611 MPa; pores < 5 voxels, truncated pores and pores in the 60 um guard band left out
+Gumbel per sample: 10 z-blocks, extrapolated to 150 mm3
+
+VALIDITY (decisions log #21): Murakami assumes discrete defects in dense metal
+  sample 2: NIST non-metal 0.98% of the core vs enclosed pores 0.94% -> valid (discrete pores)
+  sample 3: NIST non-metal 19.25% of the core vs enclosed pores 0.16% -> WARNING: most porosity is one interconnected lack-of-fusion network, left out here; these fatigue limits are UNCONSERVATIVE (too high)
+  sample 4: NIST non-metal 0.38% of the core vs enclosed pores 0.36% -> valid (discrete pores)
+  sample 5: NIST non-metal 11.03% of the core vs enclosed pores 0.19% -> WARNING: most porosity is one interconnected lack-of-fusion network, left out here; these fatigue limits are UNCONSERVATIVE (too high)
+  sample 6 (about 75% non-metal) is not a dense part and is left out of Aim 2
+
+PER SAMPLE: largest pore in the scanned core, and the extrapolated largest pore (um); fatigue limits (MPa)
+ sample source  n_pores  max_sqrtA_um  specimen_sigma_w  extrap_sqrtA_um  extrap_sqrtA_lo_um  extrap_sqrtA_hi_um  part_sigma_w  part_sigma_w_lo  part_sigma_w_hi  empty_blocks
+      2  truth     8244         147.9             340.5            171.9               140.2               200.2         332.1            323.8            343.6             0
+      2 ens_f2     8795         152.4             338.8            188.8               152.1               219.6         327.0            318.8            338.9             0
+      2 ens_f3    66404         154.2             338.2            199.4               160.0               224.1         324.0            317.8            336.1             0
+      2 ens_f4    51397         152.4             338.8            188.3               154.3               210.7         327.1            321.0            338.2             0
+      3  truth     5807         116.8             354.2            122.5                95.5               159.4         351.4            336.3            366.3             0
+      3 ens_f2     4303         114.4             355.4            113.2                85.3               149.2         356.1            340.0            373.2             0
+      3 ens_f3     3221         100.4             363.3            109.3                80.6               137.8         358.2            344.6            376.8             0
+      3 ens_f4     3820         104.7             360.7            116.6                92.2               137.3         354.3            344.8            368.4             0
+      4  truth     2114          99.1             364.0            108.1                98.4               115.6         358.8            354.8            364.5             0
+      4 ens_f2     3170         102.8             361.8            112.2               102.8               120.6         356.6            352.3            361.8             0
+      4 ens_f3     4175         101.0             362.9            108.2               100.3               115.3         358.7            355.0            363.3             0
+      4 ens_f4     2878         101.5             362.6            122.2               107.0               129.3         351.5            348.3            359.4             0
+      5  truth     2227         186.2             327.7            254.7               171.0               307.2         311.0            301.5            332.4             0
+      5 ens_f2     1409         204.1             322.7            271.4               193.5               333.4         307.8            297.4            325.6             0
+      5 ens_f3     1300         203.6             322.9            296.7               194.0               365.4         303.2            292.9            325.5             0
+      5 ens_f4     1967         204.6             322.6            250.8               155.8               332.6         311.8            297.5            337.6             0
+
+ERROR AGAINST THE 2.5 um TRUTH (MPa, estimate minus truth; negative = conservative) and the Aim-2 check (extrapolated sqrt(area) within +/-10% of the truth)
+  (the +/-10% check counts only samples marked valid above: ens_f2 2/2, ens_f3 1/2, ens_f4 1/2)
+ sample source  specimen_err_MPa  part_err_MPa  extrap_rel_err  within_tol
+      2 ens_f2            -1.703        -5.144           0.098        True
+      2 ens_f3            -2.366        -8.113           0.160       False
+      2 ens_f4            -1.711        -5.002           0.095        True
+      3 ens_f2             1.239         4.671          -0.076        True
+      3 ens_f3             9.079         6.768          -0.108       False
+      3 ens_f4             6.547         2.923          -0.048        True
+      4 ens_f2            -2.243        -2.199           0.038        True
+      4 ens_f3            -1.144        -0.062           0.001        True
+      4 ens_f4            -1.457        -7.246           0.130       False
+      5 ens_f2            -4.988        -3.263           0.065        True
+      5 ens_f3            -4.845        -7.811           0.165       False
+      5 ens_f4            -5.103         0.811          -0.016        True
+
+  samples within tolerance: ens_f2 4/4, ens_f3 1/4, ens_f4 3/4
+
+HARDNESS SWEEP: part-size fatigue limit (MPa)
+hv               300    325    350    382    400    425    450
+sample source                                                 
+2      ens_f2  274.0  290.0  306.0  327.0  339.0  355.0  371.0
+       ens_f3  271.0  287.0  303.0  324.0  336.0  352.0  368.0
+       ens_f4  274.0  290.0  306.0  327.0  339.0  355.0  371.0
+       truth   278.0  294.0  311.0  332.0  344.0  361.0  377.0
+3      ens_f2  298.0  316.0  333.0  356.0  369.0  387.0  404.0
+       ens_f3  300.0  317.0  335.0  358.0  371.0  389.0  407.0
+       ens_f4  296.0  314.0  332.0  354.0  367.0  385.0  402.0
+       truth   294.0  311.0  329.0  351.0  364.0  381.0  399.0
+4      ens_f2  298.0  316.0  334.0  357.0  369.0  387.0  405.0
+       ens_f3  300.0  318.0  336.0  359.0  372.0  389.0  407.0
+       ens_f4  294.0  312.0  329.0  352.0  364.0  382.0  399.0
+       truth   300.0  318.0  336.0  359.0  372.0  390.0  407.0
+5      ens_f2  258.0  273.0  288.0  308.0  319.0  334.0  349.0
+       ens_f3  254.0  269.0  284.0  303.0  314.0  329.0  344.0
+       ens_f4  261.0  276.0  292.0  312.0  323.0  339.0  354.0
+       truth   260.0  276.0  291.0  311.0  322.0  338.0  353.0
+====================================================================================================

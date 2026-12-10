@@ -1,0 +1,41 @@
+[11:14:19] phase 1 start; GPU NVIDIA GeForce RTX 3090
+[11:14:20] inner phantom (1200, 1001, 1001) built (1 s); projecting
+[11:25:27] inner projected (668 s)
+[11:25:28] outer phantom (600, 1024, 1024) built (668 s); projecting
+[11:35:03] projections done in 20.7 min; max line integral 3.01
+[11:35:07] saved <project>\cocr_work\sim\p2_mono\proj.npy
+[11:35:20] real (calibration slab (418, 482)): CNR 4.67, NPS centroid 0.1145 cycles/voxel, edge 10-90 5.87 voxels (31 pores, 976 patches)
+[11:36:12]   blur 0.7 smooth 0.0: I0 5.45e+04 -> CNR 4.39, NPS 0.2584, edge 2.89, score 11.76
+[11:37:03]   blur 0.7 smooth 0.7: I0 1.5e+04 -> CNR 4.90, NPS 0.1662, edge 3.29, score 5.91
+[11:37:53]   blur 0.7 smooth 1.4: I0 9.91e+03 -> CNR 6.06, NPS 0.0908, edge 4.17, score 5.06
+[11:38:43]   blur 1.4 smooth 0.0: I0 8.13e+04 -> CNR 4.12, NPS 0.2490, edge 4.17, score 10.33
+[11:39:34]   blur 1.4 smooth 0.7: I0 2.22e+04 -> CNR 4.57, NPS 0.1610, edge 4.56, score 4.17
+[11:40:25]   blur 1.4 smooth 1.4: I0 1.37e+04 -> CNR 5.41, NPS 0.0872, edge 5.18, score 3.32
+[11:41:15]   blur 2.1 smooth 0.0: I0 1.26e+05 -> CNR 3.77, NPS 0.2346, edge 5.61, score 8.54
+[11:42:06]   blur 2.1 smooth 0.7: I0 3.43e+04 -> CNR 4.12, NPS 0.1532, edge 5.97, score 3.14
+[11:42:57]   blur 2.1 smooth 1.4: I0 2.03e+04 -> CNR 4.64, NPS 0.0819, edge 6.40, score 2.48
+[11:43:48]   blur 2.8 smooth 0.0: I0 1.96e+05 -> CNR 3.36, NPS 0.2152, edge 6.90, score 8.77
+[11:44:39]   blur 2.8 smooth 0.7: I0 5.34e+04 -> CNR 3.59, NPS 0.1424, edge 7.17, score 4.46
+[11:45:30]   blur 2.8 smooth 1.4: I0 3.1e+04 -> CNR 3.87, NPS 0.0750, edge 7.38, score 4.94
+[11:45:30] best: blur 2.1 smooth 1.4 I0 2.03e+04
+[11:49:10] Simulation phase 1: real CoCr part 2 vs simulated part 2 (single energy)
+[11:49:10] 
+[11:49:10] Geometry DSO 15.0 / DSD 41.0 mm, detector 1012^2, 1600 projections, voxel 2.45 um, metal mu 0.6 /mm; 5 mm cylinder by radial/z mirroring of the labels; interior scan.
+[11:49:10] Calibration slab z 418-482; evaluation slab z 150-400 (disjoint, fresh noise).
+[11:49:10] Fitted: I0 2.03e+04 photons/pixel, detector blur sigma 2.1 px, recon smoothing sigma 1.4 px (grids (0.7, 1.4, 2.1, 2.8) / (0.0, 0.7, 1.4)).
+[11:49:10] 
+[11:49:10] Match check (evaluation slab)          real      sim     pass
+[11:49:10]   contrast-to-noise (+/-15%)              4.144    4.704   PASS
+[11:49:10]   NPS centroid, cycles/voxel (+/-15%)     0.114    0.080   FAIL
+[11:49:10]   edge 10-90% width, voxels (+/-1)        7.173    6.736   PASS
+[11:49:10]   pore hit rate per size, mid-grey threshold (+/-0.05; bins with >= 20 pores):
+[11:49:10]     eqd     5-10 um  n   394  real 0.690  sim 0.107  FAIL
+[11:49:10]     eqd    10-15 um  n   356  real 0.989  sim 0.629  FAIL
+[11:49:10]     eqd    15-20 um  n   495  real 1.000  sim 0.970  PASS
+[11:49:10]     eqd    20-30 um  n   655  real 1.000  sim 0.998  PASS
+[11:49:10]     eqd    30-50 um  n   359  real 1.000  sim 1.000  PASS
+[11:49:10]     eqd   50-inf um  n    30  real 1.000  sim 1.000  PASS
+[11:49:10]   false-alarm voxels in metal: real 3.71e-02, sim 4.55e-04
+[11:49:10] 
+[11:49:10] OVERALL: FAIL
+[11:49:10] done

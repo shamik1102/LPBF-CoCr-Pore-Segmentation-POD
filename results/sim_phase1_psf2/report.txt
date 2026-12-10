@@ -1,0 +1,21 @@
+Simulation phase 1 refit: real CoCr part 2 vs simulated part 2, core + halo detector blur (#191)
+
+Geometry as #189 (DSO 15.0 / DSD 41.0 mm, 1012^2 detector, 1600 projections, metal mu 0.6 /mm, single energy).
+Calibration slab z 418-482; evaluation slab z 150-400 (disjoint, fresh noise).
+Fitted: I0 2.51e+04 photons/pixel; PSF core sigma 0.5 px, halo sigma 8.0 px, halo fraction 0.3; recon smoothing sigma 0.7 px.
+Grids: core (0.5, 1.0, 1.5), halo (4.0, 8.0), fraction (0.15, 0.3), smoothing (0.7, 1.05).
+
+Match check (evaluation slab)          real      sim     pass
+  contrast-to-noise (+/-15%)              4.144    4.535   PASS
+  NPS centroid, cycles/voxel (+/-15%)     0.114    0.157   FAIL
+  edge 10-90% width, voxels (+/-1)        7.173    3.763   FAIL
+  pore hit rate per size, mid-grey threshold (+/-0.05; bins with >= 20 pores):
+    eqd     5-10 um  n   394  real 0.690  sim 0.622  FAIL
+    eqd    10-15 um  n   356  real 0.989  sim 1.000  PASS
+    eqd    15-20 um  n   495  real 1.000  sim 1.000  PASS
+    eqd    20-30 um  n   655  real 1.000  sim 1.000  PASS
+    eqd    30-50 um  n   359  real 1.000  sim 1.000  PASS
+    eqd   50-inf um  n    30  real 1.000  sim 1.000  PASS
+  false-alarm voxels in metal: real 3.71e-02, sim 7.05e-03
+
+OVERALL: FAIL

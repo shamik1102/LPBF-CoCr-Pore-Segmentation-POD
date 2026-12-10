@@ -1,0 +1,64 @@
+run,factor,method,parts,largest_found,top1_found,top5_found,top10_found,ge50um_found,ge75um_found,ge100um_found,largest_missed_um_max
+"box, 5 seeds (sweep)",2,ens,5,5/5,5/5,25/25,50/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",2,ens_avg,5,5/5,5/5,25/25,49/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",2,single0,5,5/5,5/5,25/25,50/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",2,single1,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",2,single2,5,5/5,5/5,25/25,49/50,490/490,81/81,20/20,28.5
+"box, 5 seeds (sweep)",2,single3,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",2,single4,5,5/5,5/5,25/25,50/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",3,ens,5,5/5,5/5,24/25,48/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",3,ens_avg,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",3,single0,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",3,single1,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",3,single2,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",3,single3,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",3,single4,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",4,ens,5,5/5,5/5,23/25,43/50,490/490,81/81,20/20,38.5
+"box, 5 seeds (sweep)",4,ens_avg,5,5/5,5/5,23/25,43/50,490/490,81/81,20/20,39.8
+"box, 5 seeds (sweep)",4,single0,5,5/5,5/5,24/25,44/50,490/490,81/81,20/20,39.8
+"box, 5 seeds (sweep)",4,single1,5,5/5,5/5,23/25,45/50,490/490,81/81,20/20,39.8
+"box, 5 seeds (sweep)",4,single2,5,5/5,5/5,23/25,43/50,490/490,81/81,20/20,39.8
+"box, 5 seeds (sweep)",4,single3,5,5/5,5/5,22/25,42/50,490/490,81/81,20/20,39.8
+"box, 5 seeds (sweep)",4,single4,5,5/5,5/5,22/25,42/50,490/490,81/81,20/20,38.5
+"box, threshold baseline",2,baseline,5,5/5,5/5,24/25,46/50,490/490,81/81,20/20,48.0
+"box, threshold baseline",3,baseline,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,47.8
+"box, threshold baseline",4,baseline,5,5/5,5/5,24/25,48/50,490/490,81/81,20/20,47.8
+"realistic, 5 seeds (sweep)",2,ens,5,5/5,5/5,25/25,48/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",2,ens_avg,5,5/5,5/5,25/25,48/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",2,single0,5,5/5,5/5,25/25,50/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",2,single1,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",2,single2,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,35.5
+"realistic, 5 seeds (sweep)",2,single3,5,5/5,5/5,25/25,50/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",2,single4,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",3,ens,5,5/5,5/5,24/25,46/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",3,ens_avg,5,5/5,5/5,24/25,46/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",3,single0,5,5/5,5/5,23/25,45/50,490/490,81/81,20/20,43.0
+"realistic, 5 seeds (sweep)",3,single1,5,5/5,5/5,24/25,48/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",3,single2,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,39.9
+"realistic, 5 seeds (sweep)",3,single3,5,5/5,5/5,24/25,46/50,490/490,81/81,20/20,43.0
+"realistic, 5 seeds (sweep)",3,single4,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",4,ens,5,5/5,5/5,23/25,44/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",4,ens_avg,5,5/5,5/5,22/25,43/50,490/490,81/81,20/20,39.8
+"realistic, 5 seeds (sweep)",4,single0,5,5/5,5/5,21/25,41/50,490/490,81/81,20/20,39.9
+"realistic, 5 seeds (sweep)",4,single1,5,5/5,5/5,23/25,46/50,490/490,81/81,20/20,43.0
+"realistic, 5 seeds (sweep)",4,single2,5,5/5,5/5,22/25,43/50,490/490,81/81,20/20,38.5
+"realistic, 5 seeds (sweep)",4,single3,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,39.8
+"realistic, 5 seeds (sweep)",4,single4,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,47.8
+"realistic, option A, 3 seeds",2,ens,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,38.5
+"realistic, option A, 3 seeds",2,ens_avg,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,38.5
+"realistic, option A, 3 seeds",2,single0,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,38.5
+"realistic, option A, 3 seeds",2,single1,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,38.5
+"realistic, option A, 3 seeds",2,single2,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,38.5
+"realistic, option A, 3 seeds",3,ens,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,38.5
+"realistic, option A, 3 seeds",3,ens_avg,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,38.5
+"realistic, option A, 3 seeds",3,single0,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,39.9
+"realistic, option A, 3 seeds",3,single1,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,38.5
+"realistic, option A, 3 seeds",3,single2,5,5/5,5/5,22/25,44/50,490/490,81/81,20/20,38.5
+"realistic, option A, 3 seeds",4,ens,5,5/5,5/5,21/25,42/50,490/490,81/81,20/20,39.9
+"realistic, option A, 3 seeds",4,ens_avg,5,5/5,5/5,21/25,41/50,490/490,81/81,20/20,39.9
+"realistic, option A, 3 seeds",4,single0,5,5/5,5/5,21/25,41/50,490/490,81/81,20/20,47.8
+"realistic, option A, 3 seeds",4,single1,5,5/5,5/5,24/25,46/50,490/490,81/81,20/20,47.8
+"realistic, option A, 3 seeds",4,single2,5,4/5,4/5,20/25,40/50,490/490,81/81,20/20,38.7
+"realistic, threshold baseline",2,baseline,5,5/5,5/5,24/25,47/50,490/490,81/81,20/20,48.0
+"realistic, threshold baseline",3,baseline,5,5/5,5/5,24/25,48/50,489/490,81/81,20/20,50.1
+"realistic, threshold baseline",4,baseline,5,5/5,5/5,24/25,47/50,486/490,81/81,20/20,54.3

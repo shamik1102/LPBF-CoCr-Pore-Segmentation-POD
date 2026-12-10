@@ -1,0 +1,27 @@
+Truncated vs enclosed pores, CoCr labels (pores >= 5 voxels; truncated sizes are visible sizes = lower bounds)
+enclosed = all enclosed pores (core and guard band); core = centroid >= 60 um inside the circle (what POD/Aim 2 use)
+
+part 2: enclosed 9641 (core 8244), truncated 563 (touch circle 221, touch z-end 342)
+  sqrt_area median / p90 / p99 / max (um): enclosed core 19.4 / 36.9 / 63.9 / 147.9; truncated 20.8 / 42.9 / 110.5 / 167.8
+  share truncated by size bin: 0-10: 0.07 (n 1851); 10-20: 0.04 (n 3798); 20-30: 0.06 (n 2677); 30-50: 0.07 (n 1581); 50-75: 0.08 (n 243); 75-100: 0.16 (n 32); 100-150: 0.40 (n 20); 150-1000000000: 1.00 (n 2)
+  z-blocks where a truncated pore (visible size) is larger than the largest enclosed core pore: 4/10; block 0: 119 -> 119 um, block 2: 90 -> 111 um, block 4: 107 -> 168 um, block 9: 100 -> 110 um
+
+part 3: enclosed 6704 (core 5807), truncated 754 (touch circle 458, touch z-end 296)
+  sqrt_area median / p90 / p99 / max (um): enclosed core 11.4 / 25.2 / 49.0 / 116.8; truncated 13.0 / 37.3 / 77.9 / 2373.9
+  share truncated by size bin: 0-10: 0.09 (n 3367); 10-20: 0.09 (n 2693); 20-30: 0.12 (n 912); 30-50: 0.19 (n 391); 50-75: 0.40 (n 82); 75-100: 0.62 (n 8); 100-150: 0.50 (n 2); 150-1000000000: 1.00 (n 3)
+  z-blocks where a truncated pore (visible size) is larger than the largest enclosed core pore: 4/10; block 0: 117 -> 155 um, block 4: 52 -> 2374 um, block 8: 61 -> 61 um, block 9: 77 -> 82 um
+
+part 4: enclosed 2287 (core 2114), truncated 267 (touch circle 61, touch z-end 206)
+  sqrt_area median / p90 / p99 / max (um): enclosed core 18.0 / 44.0 / 74.2 / 99.1; truncated 5.4 / 40.3 / 72.3 / 149.2
+  share truncated by size bin: 0-10: 0.37 (n 401); 10-20: 0.03 (n 1112); 20-30: 0.07 (n 520); 30-50: 0.09 (n 356); 50-75: 0.12 (n 143); 75-100: 0.05 (n 21); 100-150: 1.00 (n 1)
+  z-blocks where a truncated pore (visible size) is larger than the largest enclosed core pore: 1/10; block 4: 89 -> 149 um
+
+part 5: enclosed 2498 (core 2227), truncated 249 (touch circle 100, touch z-end 149)
+  sqrt_area median / p90 / p99 / max (um): enclosed core 11.3 / 25.6 / 71.5 / 186.2; truncated 15.1 / 57.9 / 168.2 / 2154.4
+  share truncated by size bin: 0-10: 0.06 (n 1189); 10-20: 0.07 (n 1001); 20-30: 0.13 (n 318); 30-50: 0.17 (n 166); 50-75: 0.43 (n 35); 75-100: 0.33 (n 18); 100-150: 0.54 (n 13); 150-1000000000: 0.86 (n 7)
+  z-blocks where a truncated pore (visible size) is larger than the largest enclosed core pore: 5/10; block 0: 110 -> 155 um, block 1: 76 -> 313 um, block 4: 93 -> 2154 um, block 5: 143 -> 147 um, block 9: 47 -> 180 um
+
+part 6: enclosed 1153 (core 1066), truncated 99 (touch circle 34, touch z-end 65)
+  sqrt_area median / p90 / p99 / max (um): enclosed core 8.3 / 15.4 / 21.9 / 26.1; truncated 10.7 / 20.8 / 82.9 / 2378.8
+  share truncated by size bin: 0-10: 0.06 (n 806); 10-20: 0.09 (n 407); 20-30: 0.38 (n 37); 30-50: 1.00 (n 1); 150-1000000000: 1.00 (n 1)
+  z-blocks where a truncated pore (visible size) is larger than the largest enclosed core pore: 3/10; block 0: 24 -> 36 um, block 4: 22 -> 2379 um, block 9: 19 -> 22 um

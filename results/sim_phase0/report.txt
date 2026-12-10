@@ -1,0 +1,28 @@
+GPU NVIDIA GeForce RTX 3090; torch 2.5.1+cu124
+Geometry: 256^3 voxels of 10 um; DSO 50.0 mm, DSD 100.0 mm (generic); detector 320x320 of 20 um; 400 angles
+
+1. Projector vs exact sphere chords (rays within 90% of the radius)
+   mean error -0.21 um, mean |error| 2.36 um, max |error| 9.15 um; max chord 1600 um (voxelised sphere: errors of ~1 voxel = 10 um expected at most)
+
+2. FDK of a cylinder (radius 1 mm, mu 0.5/mm) with 7 spherical pores, noise-free, ram-lak
+   metal: mean 0.5000 /mm (true 0.5000), sd 0.0033; RMSE over the core 0.0051
+   noise-free pore r  15 um: centre mu +0.148; found, 8 voxels vs 14 true
+   noise-free pore r  25 um: centre mu -0.003; found, 56 voxels vs 65 true
+   noise-free pore r  40 um: centre mu +0.005; found, 280 voxels vs 268 true
+   noise-free pore r  60 um: centre mu +0.002; found, 912 voxels vs 905 true
+   noise-free pore r  80 um: centre mu +0.003; found, 2176 voxels vs 2145 true
+   noise-free pore r  20 um: centre mu +0.038; found, 32 voxels vs 34 true
+   noise-free pore r  30 um: centre mu -0.007; found, 68 voxels vs 113 true
+
+3. Poisson noise, 2e+04 photons per pixel unattenuated (transmission through 2 mm here ~37%)
+   metal sd 0.0297 /mm -> contrast-to-noise (metal/sd) 16.8
+   noisy pore r  15 um: centre mu +0.167; found, 8 voxels vs 14 true
+   noisy pore r  25 um: centre mu -0.002; found, 56 voxels vs 65 true
+   noisy pore r  40 um: centre mu +0.013; found, 280 voxels vs 268 true
+   noisy pore r  60 um: centre mu -0.073; found, 912 voxels vs 905 true
+   noisy pore r  80 um: centre mu +0.006; found, 2176 voxels vs 2145 true
+   noisy pore r  20 um: centre mu -0.002; found, 32 voxels vs 34 true
+   noisy pore r  30 um: centre mu -0.042; found, 67 voxels vs 113 true
+
+   time: forward 4.1 s (9.0 G samples/s), FDK 0.8 s (8.3 G voxel-angles/s); peak GPU memory 2.6 GB
+   extrapolated to 1000^3 voxels, 1100^2 detector, 1,500 angles: forward ~12 min, FDK ~3 min per scan (volume 4 GB float32 on the GPU)

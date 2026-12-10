@@ -1,0 +1,20 @@
+Simulation phase 1: real CoCr part 2 vs simulated part 2 (single energy)
+
+Geometry DSO 15.0 / DSD 41.0 mm, detector 1012^2, 1600 projections, voxel 2.45 um, metal mu 0.6 /mm; 5 mm cylinder by radial/z mirroring of the labels; interior scan.
+Calibration slab z 418-482; evaluation slab z 150-400 (disjoint, fresh noise).
+Fitted: I0 2.03e+04 photons/pixel, detector blur sigma 2.1 px, recon smoothing sigma 1.4 px (grids (0.7, 1.4, 2.1, 2.8) / (0.0, 0.7, 1.4)).
+
+Match check (evaluation slab)          real      sim     pass
+  contrast-to-noise (+/-15%)              4.144    4.704   PASS
+  NPS centroid, cycles/voxel (+/-15%)     0.114    0.080   FAIL
+  edge 10-90% width, voxels (+/-1)        7.173    6.736   PASS
+  pore hit rate per size, mid-grey threshold (+/-0.05; bins with >= 20 pores):
+    eqd     5-10 um  n   394  real 0.690  sim 0.107  FAIL
+    eqd    10-15 um  n   356  real 0.989  sim 0.629  FAIL
+    eqd    15-20 um  n   495  real 1.000  sim 0.970  PASS
+    eqd    20-30 um  n   655  real 1.000  sim 0.998  PASS
+    eqd    30-50 um  n   359  real 1.000  sim 1.000  PASS
+    eqd   50-inf um  n    30  real 1.000  sim 1.000  PASS
+  false-alarm voxels in metal: real 3.71e-02, sim 4.55e-04
+
+OVERALL: FAIL

@@ -1,0 +1,68 @@
+====================================================================================================
+AIM 2 on CoCr: internal pores only (C = 1.56), HV 382, defect-free limit 611 MPa; pores < 5 voxels, truncated pores and pores in the 60 um guard band left out
+Gumbel per sample: 10 z-blocks, extrapolated to 150 mm3
+
+VALIDITY (decisions log #21): Murakami assumes discrete defects in dense metal
+  sample 2: NIST non-metal 0.98% of the core vs enclosed pores 0.94% -> valid (discrete pores)
+  sample 3: NIST non-metal 19.25% of the core vs enclosed pores 0.16% -> WARNING: most porosity is one interconnected lack-of-fusion network, left out here; these fatigue limits are UNCONSERVATIVE (too high)
+  sample 4: NIST non-metal 0.38% of the core vs enclosed pores 0.36% -> valid (discrete pores)
+  sample 5: NIST non-metal 11.03% of the core vs enclosed pores 0.19% -> WARNING: most porosity is one interconnected lack-of-fusion network, left out here; these fatigue limits are UNCONSERVATIVE (too high)
+  sample 6 (about 75% non-metal) is not a dense part and is left out of Aim 2
+
+PER SAMPLE: largest pore in the scanned core, and the extrapolated largest pore (um); fatigue limits (MPa)
+ sample           source  n_pores  max_sqrtA_um  specimen_sigma_w  extrap_sqrtA_um  extrap_sqrtA_lo_um  extrap_sqrtA_hi_um  part_sigma_w  part_sigma_w_lo  part_sigma_w_hi  empty_blocks
+      2            truth     8244         147.9             340.5            171.9               140.2               200.2         332.1            323.8            343.6             0
+      2 best_baseline_f2    15145         121.9             351.7            142.1               118.6               161.4         342.8            335.6            353.3             0
+      2 best_baseline_f3     9666         119.6             352.8            133.0               110.3               154.3         346.6            338.1            357.6             0
+      2 best_baseline_f4     7761         111.3             357.1            144.6               113.9               160.2         341.8            336.1            355.7             0
+      3            truth     5807         116.8             354.2            122.5                95.5               159.4         351.4            336.3            366.3             0
+      3 best_baseline_f2    65632         125.0             350.2            153.3               123.5               174.8         338.5            331.2            350.9             0
+      3 best_baseline_f3    32858         134.3             346.1            182.4               149.2               202.5         328.9            323.2            340.0             0
+      3 best_baseline_f4    21103         180.4             329.5            212.6               172.5               250.6         320.6            311.9            331.9             0
+      4            truth     2114          99.1             364.0            108.1                98.4               115.6         358.8            354.8            364.5             0
+      4 best_baseline_f2     4214          92.0             368.6            119.9                94.2               131.1         352.6            347.4            367.2             0
+      4 best_baseline_f3     3163          90.8             369.4            106.7                89.8               118.9         359.6            353.1            370.1             0
+      4 best_baseline_f4     3221          88.6             370.9            108.4                93.5               117.4         358.6            353.9            367.6             0
+      5            truth     2227         186.2             327.7            254.7               171.0               307.2         311.0            301.5            332.4             0
+      5 best_baseline_f2    19261         405.1             287.9            666.4               466.1               777.0         265.0            258.3            281.2             0
+      5 best_baseline_f3     9403         395.7             289.0            592.9               455.1               683.9         270.2            263.8            282.4             0
+      5 best_baseline_f4     5790         391.3             289.6            598.9               445.9               671.7         269.7            264.6            283.3             0
+
+ERROR AGAINST THE 2.5 um TRUTH (MPa, estimate minus truth; negative = conservative) and the Aim-2 check (extrapolated sqrt(area) within +/-10% of the truth)
+  (the +/-10% check counts only samples marked valid above: best_baseline_f2 0/2, best_baseline_f3 1/2, best_baseline_f4 1/2)
+ sample           source  specimen_err_MPa  part_err_MPa  extrap_rel_err  within_tol
+      2 best_baseline_f2            11.145        10.718          -0.174       False
+      2 best_baseline_f3            12.244        14.518          -0.226       False
+      2 best_baseline_f4            16.519         9.726          -0.159       False
+      3 best_baseline_f2            -3.960       -12.891           0.251       False
+      3 best_baseline_f3            -8.109       -22.536           0.488       False
+      3 best_baseline_f4           -24.729       -30.833           0.735       False
+      4 best_baseline_f2             4.565        -6.148           0.109       False
+      4 best_baseline_f3             5.370         0.808          -0.013        True
+      4 best_baseline_f4             6.889        -0.179           0.003        True
+      5 best_baseline_f2           -39.831       -46.064           1.616       False
+      5 best_baseline_f3           -38.695       -40.852           1.328       False
+      5 best_baseline_f4           -38.162       -41.303           1.351       False
+
+  samples within tolerance: best_baseline_f2 0/4, best_baseline_f3 1/4, best_baseline_f4 1/4
+
+HARDNESS SWEEP: part-size fatigue limit (MPa)
+hv                         300    325    350    382    400    425    450
+sample source                                                           
+2      best_baseline_f2  287.0  304.0  321.0  343.0  355.0  372.0  389.0
+       best_baseline_f3  290.0  307.0  325.0  347.0  359.0  376.0  394.0
+       best_baseline_f4  286.0  303.0  320.0  342.0  354.0  371.0  388.0
+       truth             278.0  294.0  311.0  332.0  344.0  361.0  377.0
+3      best_baseline_f2  283.0  300.0  317.0  339.0  351.0  367.0  384.0
+       best_baseline_f3  275.0  292.0  308.0  329.0  341.0  357.0  373.0
+       best_baseline_f4  268.0  284.0  300.0  321.0  332.0  348.0  364.0
+       truth             294.0  311.0  329.0  351.0  364.0  381.0  399.0
+4      best_baseline_f2  295.0  313.0  330.0  353.0  365.0  383.0  400.0
+       best_baseline_f3  301.0  319.0  337.0  360.0  372.0  390.0  408.0
+       best_baseline_f4  300.0  318.0  336.0  359.0  371.0  389.0  407.0
+       truth             300.0  318.0  336.0  359.0  372.0  390.0  407.0
+5      best_baseline_f2  222.0  235.0  248.0  265.0  274.0  288.0  301.0
+       best_baseline_f3  226.0  240.0  253.0  270.0  280.0  293.0  307.0
+       best_baseline_f4  226.0  239.0  253.0  270.0  279.0  293.0  306.0
+       truth             260.0  276.0  291.0  311.0  322.0  338.0  353.0
+====================================================================================================

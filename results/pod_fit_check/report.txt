@@ -1,0 +1,34 @@
+Read-only check (#175): does the 2-parameter logistic POD fit (cocr_pod.fit_pod, #55) agree with the binned hit rates?
+
+The Mac session flagged (2026-12-01) that for the stronger baseline the fitted a90 lies far above the size where the
+binned hit rate already exceeds 0.9. This script compares, for the sweep's own rows (realistic model, 2x/3x/4x;
+U-Net ens_avg, ens and the threshold baseline):
+  * the fitted a90 / a90/95 (all pores, as in the sweep's POD reports);
+  * binned hit rates by sqrt(area);
+  * an empirical a90: the smallest bin edge from which every larger bin has a hit rate >= 0.90;
+  * the same logistic fitted only on pores >= 5 voxels (the recall definition, #10).
+Nothing existing is changed. Output: outputs_v4/pod_fit_check/{bins.csv, summary.csv, report.txt}.
+
+ factor   method  n_pores  a90_fit_all  a90_95_fit_all  b1_all  fitPOD_at_30  fitPOD_at_50  a90_empirical_bin  a90_fit_ge5  a90_95_fit_ge5  hit_rate_lt5um
+      2  ens_avg    50957       18.720          19.025   2.776         0.971         0.993               15.0       15.514          15.716           0.068
+      2      ens    50957       20.242          20.614   2.393         0.958         0.987               15.0       15.885          16.104           0.102
+      2 baseline    50957       74.359          77.120   1.492         0.699         0.833               30.0       42.622          43.786           0.088
+      3  ens_avg    50957       25.885          26.390   2.288         0.927         0.976               20.0       19.558          19.834           0.080
+      3      ens    50957       25.356          25.928   1.945         0.926         0.971               20.0       18.429          18.713           0.142
+      3 baseline    50957      170.624         180.985   1.164         0.543         0.683               40.0       60.692          62.869           0.096
+      4  ens_avg    50957       46.293          47.433   2.096         0.784         0.914               30.0       29.090          29.551           0.048
+      4      ens    50957       34.717          35.567   1.869         0.873         0.947               20.0       23.057          23.422           0.107
+      4 baseline    50957      556.619         618.985   0.858         0.423         0.532               40.0       93.924          98.891           0.112
+
+Binned hit rates (rate, n):
+lo                      0.0          5.0          10.0         15.0         20.0         30.0        40.0        50.0       75.0       100.0
+factor method                                                                                                                               
+2      baseline  0.09 (30753)  0.17 (6228)  0.20 (4016)  0.41 (3620)  0.72 (3739)  0.92 (1512)  0.98 (599)  1.00 (409)  1.00 (61)  1.00 (20)
+       ens       0.10 (30753)  0.26 (6228)  0.74 (4016)  0.95 (3620)  0.99 (3739)  1.00 (1512)  1.00 (599)  1.00 (409)  1.00 (61)  1.00 (20)
+       ens_avg   0.07 (30753)  0.24 (6228)  0.75 (4016)  0.95 (3620)  0.99 (3739)  1.00 (1512)  1.00 (599)  1.00 (409)  1.00 (61)  1.00 (20)
+3      baseline  0.10 (30753)  0.15 (6228)  0.12 (4016)  0.22 (3620)  0.53 (3739)  0.83 (1512)  0.96 (599)  1.00 (409)  1.00 (61)  1.00 (20)
+       ens       0.14 (30753)  0.25 (6228)  0.66 (4016)  0.89 (3620)  0.97 (3739)  1.00 (1512)  1.00 (599)  1.00 (409)  1.00 (61)  1.00 (20)
+       ens_avg   0.08 (30753)  0.16 (6228)  0.58 (4016)  0.85 (3620)  0.96 (3739)  1.00 (1512)  1.00 (599)  1.00 (409)  1.00 (61)  1.00 (20)
+4      baseline  0.11 (30753)  0.16 (6228)  0.10 (4016)  0.14 (3620)  0.36 (3739)  0.70 (1512)  0.91 (599)  0.99 (409)  1.00 (61)  1.00 (20)
+       ens       0.11 (30753)  0.16 (6228)  0.46 (4016)  0.76 (3620)  0.93 (3739)  0.99 (1512)  1.00 (599)  1.00 (409)  1.00 (61)  1.00 (20)
+       ens_avg   0.05 (30753)  0.07 (6228)  0.17 (4016)  0.50 (3620)  0.83 (3739)  0.98 (1512)  1.00 (599)  1.00 (409)  1.00 (61)  1.00 (20)
